@@ -48,6 +48,24 @@ sections:
     - file: customer-journey-sap-presales.pdf
       label: 'Customer Journey: from first meeting to winning the bid (Danish)'
 - type: cases
+  id: advisory-case
+  eyebrow: 'Advisory · December 2026'
+  heading: 'From measurement to dialogue'
+  lead: 'A market analysis and go-to-market model I prepared as an advisor to a Danish EQ/HR startup, for its founder and advisory board. The client is anonymised.'
+  items:
+  - context: 'EQ/HR startup · team development · market analysis and go-to-market · 2026'
+    title: 'Sell perspectives, not profiles'
+    text: 'A digital tool helps leaders and teams understand why they react differently to the same situation. The obvious answer is to sell it as yet another survey. But next to an engagement platform the price looks expensive, while next to a personality profile it looks cheap. The analysis maps six categories and around 20 providers and shows that mandatory workplace risk assessments (APV) and engagement surveys are the recurring reason to buy. It all comes together in one model: a digital team product as the engine and HR-led sales with paid pilots, with facilitation as the premium offer and consultants as a channel.'
+    insight: 'The survey shows what. The dialogue shows why – and what we do next.'
+    image:
+      src: img/cases/eq-hr-gtm-model.jpg
+      alt: 'Go-to-market model with a digital engine and HR-led sales'
+      w: 1200
+      h: 675
+    files:
+    - file: eq-hr-startup-markedsanalyse-gtm.pdf
+      label: 'Market analysis and GTM model, 25 slides (Danish)'
+- type: cases
   id: first-principles
   eyebrow: First principles in practice
   heading: Eight industries, one method

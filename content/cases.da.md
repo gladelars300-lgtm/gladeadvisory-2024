@@ -48,6 +48,24 @@ sections:
     - file: customer-journey-sap-presales.pdf
       label: 'Customer Journey: fra første møde til vundet bud'
 - type: cases
+  id: advisory-case
+  eyebrow: 'Advisory · december 2026'
+  heading: 'Fra måling til dialog'
+  lead: 'Markedsanalyse og GTM-model, som jeg lavede som advisor for en dansk EQ/HR-startup, til founder og advisory board. Kunden er anonymiseret.'
+  items:
+  - context: 'EQ/HR-startup · teamudvikling · markedsanalyse og go-to-market · 2026'
+    title: 'Sælg perspektiver, ikke profiler'
+    text: 'Et digitalt værktøj hjælper ledere og teams med at forstå, hvorfor de reagerer forskelligt på den samme situation. Det oplagte svar er at sælge det som endnu en måling. Men ved siden af en trivselsplatform ser prisen dyr ud, mens den ved siden af en personprofil ser billig ud. Analysen kortlægger seks kategorier og omkring 20 udbydere og viser, at lovpligtige APV- og trivselsmålinger er den tilbagevendende anledning til at købe. Det samles i én model: et digitalt teamprodukt som motor og HR-ledet salg med betalte piloter, hvor facilitering er premium og konsulenter er kanal.'
+    insight: 'Målingen viser hvad. Dialogen viser hvorfor – og hvad vi gør.'
+    image:
+      src: img/cases/eq-hr-gtm-model.jpg
+      alt: 'GTM-model med digital motor og HR-ledet salg'
+      w: 1200
+      h: 675
+    files:
+    - file: eq-hr-startup-markedsanalyse-gtm.pdf
+      label: 'Markedsanalyse og GTM-model, 25 slides'
+- type: cases
   id: first-principles
   eyebrow: First principles i praksis
   heading: Otte brancher, samme metode
