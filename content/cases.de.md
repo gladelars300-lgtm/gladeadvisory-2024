@@ -48,6 +48,24 @@ sections:
     - file: customer-journey-sap-presales.pdf
       label: 'Customer Journey: vom ersten Treffen zum gewonnenen Angebot (Dänisch)'
 - type: cases
+  id: advisory-case
+  eyebrow: 'Advisory · Dezember 2026'
+  heading: 'Von der Messung zum Dialog'
+  lead: 'Marktanalyse und Go-to-Market-Modell, die ich als Advisor für ein dänisches EQ/HR-Startup erstellt habe, für Gründer und Advisory Board. Der Kunde ist anonymisiert.'
+  items:
+  - context: 'EQ/HR-Startup · Teamentwicklung · Marktanalyse und Go-to-Market · 2026'
+    title: 'Perspektiven verkaufen, keine Profile'
+    text: 'Ein digitales Werkzeug hilft Führungskräften und Teams zu verstehen, warum sie auf dieselbe Situation unterschiedlich reagieren. Die naheliegende Antwort ist, es als weitere Umfrage zu verkaufen. Doch neben einer Mitarbeiterbefragungsplattform wirkt der Preis teuer, neben einem Persönlichkeitsprofil günstig. Die Analyse erfasst sechs Kategorien und rund 20 Anbieter und zeigt, dass die gesetzlich vorgeschriebene Gefährdungsbeurteilung (APV) und Zufriedenheitsmessungen der wiederkehrende Kaufanlass sind. Alles mündet in ein Modell: ein digitales Teamprodukt als Motor und HR-geführter Vertrieb mit bezahlten Piloten, Moderation als Premiumangebot und Berater als Kanal.'
+    insight: 'Die Messung zeigt das Was. Der Dialog zeigt das Warum – und was wir tun.'
+    image:
+      src: img/cases/eq-hr-gtm-model.jpg
+      alt: 'Go-to-Market-Modell mit digitalem Motor und HR-geführtem Vertrieb'
+      w: 1200
+      h: 675
+    files:
+    - file: eq-hr-startup-markedsanalyse-gtm.pdf
+      label: 'Marktanalyse und GTM-Modell, 25 Folien (Dänisch)'
+- type: cases
   id: featured
   tone: surface
   eyebrow: Ausgewählte Papiere

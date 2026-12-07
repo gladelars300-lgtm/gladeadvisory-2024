@@ -48,6 +48,24 @@ sections:
     - file: customer-journey-sap-presales.pdf
       label: 'Customer Journey: fra første møte til vunnet anbud (dansk)'
 - type: cases
+  id: advisory-case
+  eyebrow: 'Advisory · desember 2026'
+  heading: 'Fra måling til dialog'
+  lead: 'Markedsanalyse og go-to-market-modell som jeg laget som rådgiver for en dansk EQ/HR-startup, til gründer og advisory board. Kunden er anonymisert.'
+  items:
+  - context: 'EQ/HR-startup · teamutvikling · markedsanalyse og go-to-market · 2026'
+    title: 'Selg perspektiver, ikke profiler'
+    text: 'Et digitalt verktøy hjelper ledere og team med å forstå hvorfor de reagerer ulikt på den samme situasjonen. Det opplagte svaret er å selge det som enda en måling. Men ved siden av en plattform for medarbeiderundersøkelser ser prisen dyr ut, mens den ser billig ut ved siden av en personprofil. Analysen kartlegger seks kategorier og rundt 20 leverandører og viser at lovpålagte arbeidsmiljøvurderinger (APV) og trivselsmålinger er den tilbakevendende anledningen til å kjøpe. Alt samles i én modell: et digitalt teamprodukt som motor og HR-ledet salg med betalte piloter, der fasilitering er premium og konsulenter er en kanal.'
+    insight: 'Målingen viser hva. Dialogen viser hvorfor – og hva vi gjør.'
+    image:
+      src: img/cases/eq-hr-gtm-model.jpg
+      alt: 'Go-to-market-modell med digital motor og HR-ledet salg'
+      w: 1200
+      h: 675
+    files:
+    - file: eq-hr-startup-markedsanalyse-gtm.pdf
+      label: 'Markedsanalyse og GTM-modell, 25 lysbilder (dansk)'
+- type: cases
   id: featured
   tone: surface
   eyebrow: Utvalgte dokumenter
