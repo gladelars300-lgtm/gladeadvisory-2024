@@ -74,6 +74,23 @@ sections:
   - title: Forankr og styr.
     text: Ejerskab, sporbarhed og EU AI Act bygget ind i løsningen, ikke beskrevet i en rapport.
 - type: cards
+  id: roles
+  tone: surface
+  eyebrow: 'Roller'
+  heading: 'Nogen skal vælge, måle og stoppe'
+  lead: 'Når det bliver billigt at bygge AI, er den knappe ressource opmærksomhed og ibrugtagning, ikke udviklingstimer. De fleste organisationer har de tre første roller. Den fjerde mangler som regel.'
+  cols: 2
+  numbered: true
+  items:
+  - title: 'Platform / Enterprise AI'
+    text: 'Modeller, infrastruktur, sikkerhed og træning. Gør det billigt og sikkert at bygge.'
+  - title: 'AI-ingeniør'
+    text: 'Bygger og tester agenten sammen med dem, der kender processen.'
+  - title: 'Procesejer og interessenter'
+    text: 'Ejer indsigten i problemet og det daglige arbejde. Uden dem virker intet i drift.'
+  - title: 'Dirigenten: vores rolle'
+    text: 'Ejer kæden fra forretningens smerte via indsigt, AI-ændring og KPI til realiseret gevinst og har mandat til at sige stop. Opfølgningen starter ved første designmøde.'
+- type: cards
   id: layers
   eyebrow: Referencearkitektur
   heading: Fem lag fra data til governance
@@ -156,6 +173,11 @@ sections:
   groups:
   - heading: Papirer
     items:
+    - file: ai-piloter-vaelg-maal-stop.pdf
+      context: 'Glade Advisory Group · december 2026'
+      title: 'For mange AI-piloter er problemet, ikke fremskridtet'
+      text: 'Når det er billigt at bygge, bliver det dyrt at vælge forkert. Hvorfor piloterne hober sig op, den manglende rolle, kæden fra smerte til realiseret gevinst og ærlig måling.'
+      meta: PDF · dansk
     - file: fpf-ai-stoerre-ikke-mere-produktive.pdf
       context: 'First Principles Friday · november 2026'
       title: 'AI gjorde virksomhederne større, ikke mere produktive'

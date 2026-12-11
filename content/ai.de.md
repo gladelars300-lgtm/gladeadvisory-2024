@@ -74,6 +74,23 @@ sections:
   - title: Verankern und steuern.
     text: Verantwortung, Nachvollziehbarkeit und EU AI Act in die Lösung eingebaut, nicht in einem Bericht beschrieben.
 - type: cards
+  id: roles
+  tone: surface
+  eyebrow: 'Rollen'
+  heading: 'Jemand muss auswählen, messen und stoppen'
+  lead: 'Wenn KI günstig zu bauen ist, sind Aufmerksamkeit und Akzeptanz knapp, nicht Entwicklerstunden. Die meisten Organisationen haben die ersten drei Rollen. Die vierte fehlt meistens.'
+  cols: 2
+  numbered: true
+  items:
+  - title: 'Plattform / Enterprise AI'
+    text: 'Modelle, Infrastruktur, Sicherheit und Schulung. Macht das Bauen günstig und sicher.'
+  - title: 'KI-Engineer'
+    text: 'Baut und testet den Agenten, gemeinsam mit denen, die den Prozess kennen.'
+  - title: 'Prozessverantwortliche und Stakeholder'
+    text: 'Kennen das Problem und die tägliche Arbeit. Ohne sie funktioniert nichts im Betrieb.'
+  - title: 'Der Dirigent: unsere Rolle'
+    text: 'Verantwortet die Kette vom geschäftlichen Schmerz über Erkenntnis, KI-Veränderung und KPI bis zum realisierten Nutzen und darf Stopp sagen. Die Nachverfolgung beginnt beim ersten Designtermin.'
+- type: cards
   id: layers
   eyebrow: Referenzarchitektur
   heading: Fünf Ebenen von Daten bis Governance
@@ -156,6 +173,11 @@ sections:
   groups:
   - heading: Papiere
     items:
+    - file: ai-pilots-choose-measure-stop.pdf
+      context: 'Glade Advisory Group · Dezember 2026'
+      title: 'Zu viele KI-Piloten sind das Problem, nicht der Fortschritt'
+      text: 'Wenn Bauen günstig ist, wird die falsche Auswahl teuer. Warum sich Piloten stapeln, die fehlende Rolle, die Kette vom Schmerz zum realisierten Nutzen und ehrliches Messen.'
+      meta: PDF · Englisch
     - file: fpf-ai-stoerre-ikke-mere-produktive.pdf
       context: 'First Principles Friday · november 2026'
       title: 'KI machte Unternehmen größer, nicht produktiver'

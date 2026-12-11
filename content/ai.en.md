@@ -74,6 +74,23 @@ sections:
   - title: Embed and govern.
     text: Ownership, traceability and the EU AI Act built into the solution, not described in a report.
 - type: cards
+  id: roles
+  tone: surface
+  eyebrow: 'Roles'
+  heading: 'Someone must choose, measure and stop'
+  lead: 'When building AI gets cheap, the scarce resource is attention and adoption, not development hours. Most organisations have the first three roles. The fourth is usually missing.'
+  cols: 2
+  numbered: true
+  items:
+  - title: 'Platform / Enterprise AI'
+    text: 'Models, infrastructure, security and training. Makes building cheap and safe.'
+  - title: 'AI engineer'
+    text: 'Builds and tests the agent, together with the people who know the process.'
+  - title: 'Process owner and stakeholders'
+    text: 'Own the insight into the problem and the daily work. Without them, nothing works in production.'
+  - title: 'The conductor: our role'
+    text: 'Owns the chain from business pain via insight, AI change and KPI to realised benefit, and has the mandate to say stop. Follow-up starts at the first design session.'
+- type: cards
   id: layers
   eyebrow: Reference architecture
   heading: Five layers from data to governance
@@ -156,6 +173,11 @@ sections:
   groups:
   - heading: Papers
     items:
+    - file: ai-pilots-choose-measure-stop.pdf
+      context: 'Glade Advisory Group · December 2026'
+      title: 'Too many AI pilots is the problem, not the progress'
+      text: 'When building is cheap, choosing wrong becomes expensive. Why pilots pile up, the missing role, the six-step chain from pain to realised benefit, and how to measure honestly.'
+      meta: PDF · English
     - file: fpf-ai-stoerre-ikke-mere-produktive.pdf
       context: 'First Principles Friday · november 2026'
       title: 'AI made companies bigger, not more productive'
